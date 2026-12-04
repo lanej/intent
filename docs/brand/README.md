@@ -1,28 +1,28 @@
 # Intent identity
 
-![Intent branding sheet with the open-switch mark, wordmark, single-ink and small-size examples, and Sage Midnight palette](intent-brand-sheet.png)
+![Intent branding sheet showing the pushbutton mark, wordmark, single-ink treatment, small sizes, and Sage Midnight palette](intent-brand-sheet.png)
 
-The mark is an **open contact**. A lavender blade pivots toward a fixed sage contact. The gap stands for the decision a person still has to make. Keep the gap visible wherever the mark appears.
+Intent’s mark is a **pushbutton on a hexagonal mount**. The round lavender cap sits raised above the sage mount, ready for a person to press.
 
 ## Artwork
 
 | Asset | Use |
 | --- | --- |
-| [Wordmark and glyph](intent-lockup.svg) | Use the horizontal lockup when introducing Intent. The lettering is outlined Noto Sans Display Bold. |
+| [Wordmark and glyph](intent-lockup.svg) | Introduce Intent with the horizontal lockup. The outlined Noto Sans Display Bold lettering scales with the mark. |
 | [Color mark](intent-mark.svg) | Use the compact mark where the name is already visible. Its Midnight tile works on light and dark pages. |
-| [Single-ink mark](intent-mark-mono.svg) | Use the same silhouette in one color. Inline the SVG to inherit the surrounding text color through `currentColor`. |
-| [Branding sheet](intent-brand-sheet.png) | Open at full size to inspect the mark at 16, 24, 32, and 48 pixels. |
+| [Single-ink mark](intent-mark-mono.svg) | Use on a plain, contrasting background. Inline the SVG to inherit the surrounding text color through `currentColor`. |
+| [Branding sheet](intent-brand-sheet.png) | View the color and single-ink artwork together and inspect the mark at small sizes. |
 
-Keep at least one pivot diameter of clear space between the artwork and nearby text or graphics. Use the supplied lockup when setting the name beside the mark. Reserve decision labels such as `Approved` for the result of a request.
+In single ink, leave the space between the cap and mount transparent so both silhouettes remain distinct at small sizes. Use the mark to identify Intent. Reserve `Approved` for a request that actually received that decision.
 
 ## Sage Midnight palette
 
 | Element | Token | Hex |
 | --- | --- | --- |
 | Canvas | Charcoal (Midnight) | `#0D1513` |
-| Switch blade | Lavender | `#C4B2D9` |
-| Fixed contact | Sage | `#ACC8B7` |
+| Button cap | Lavender | `#C4B2D9` |
+| Hexagonal mount | Sage | `#ACC8B7` |
 | Wordmark and headings | Snow | `#EEF1EE` |
 | Supporting text | Muted | `#A3B1A7` |
 
-Lavender is the theme’s focus color. The raised blade and open gap preserve the meaning in a single ink. The palette comes from the [Sage Midnight theme](https://github.com/lanej/dotfiles/blob/master/design-system/themes/sage.toml).
+Lavender is the theme’s focus color. It draws the eye to the part a person would press. [Sage Midnight palette](https://github.com/lanej/dotfiles/blob/master/design-system/themes/sage.toml)

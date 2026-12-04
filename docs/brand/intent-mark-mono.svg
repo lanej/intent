@@ -1,6 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title desc">
   <title id="title">Intent</title>
-  <desc id="desc">An open switch in one ink.</desc>
-<path fill="currentColor" fill-rule="evenodd" d="M2 39h6.94a9.1 9.1 0 0 1 10.33-4.81l21.16-17.75a5.25 5.25 0 0 1 6.75 8.04L26.12 42.15A9.15 9.15 0 0 1 8.84 47H2ZM20.2 43a3.2 3.2 0 1 0-6.4 0 3.2 3.2 0 0 0 6.4 0Z"/>
-<path fill="currentColor" d="M42 39a5 5 0 0 1 10 0v0.5h10V47H42Z"/>
+  <desc id="desc">A raised circular pushbutton above a hexagonal mount, in one ink.</desc>
+<g transform="translate(0 0) scale(1)">
+  <path fill="currentColor" d="M14 19c0-5.7 8.1-10 18-10s18 4.3 18 10v7c0 5.6-8.1 10-18 10s-18-4.4-18-10Z"/>
+  <path fill="currentColor" d="M13 30c2.1 5.7 9.1 9.5 19 9.5S49.4 36 51 30.5l7 4.7v9l-24.4 12.6a3.7 3.7 0 0 1-3.2 0L6 44.2v-9Z"/>
+</g>
 </svg>
